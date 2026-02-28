@@ -1,0 +1,15 @@
+# User-agent: * means these rules apply to all search engines (Google, Bing, etc.)
+User-agent: *
+
+# Allow crawling of public pages
+Allow: /
+Allow: /menu
+Allow: /gallery
+Allow: /contact
+
+# DISALLOW: Keep search engines out of your management area
+Disallow: /admin
+Disallow: /dashboard
+
+# Link to your sitemap to help Google find everything else
+Sitemap: https://stockmensxdinner.netlify.app/sitemap.xml

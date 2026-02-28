@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Stockmen's X Dinner | Neighborly South St. Paul Legend Since 1969</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link rel="preload" as="image" href="/hero-bg.webp" fetchpriority="high">
+
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    
+    <meta name="title" content="Stockmen's X Dinner | South St. Paul, MN">
+    <meta name="description" content="Serving hearty meals, Gyro Sandwiches, and warm smiles at 501 Farwell Ave. Proudly serving the South St. Paul community and members of the MMA since 1969.">
+    <meta name="keywords" content="Stockmen's, Diner, South St. Paul, Minnesota Malayalee Association, 501 Farwell Ave, Gyro Sandwich, Breakfast, Burgers">
+    <meta name="author" content="Sravan Kalpaka">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Stockmen's X Dinner",
+      "image": "https://stockmensxdinner.com/og-image.jpg",
+      "@id": "https://stockmensxdinner.com",
+      "url": "https://stockmensxdinner.com",
+      "telephone": "+16514476985",
+      "email": "xdiner2@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "501 Farwell Ave",
+        "addressLocality": "South St. Paul",
+        "addressRegion": "MN",
+        "postalCode": "55075",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 44.8913, 
+        "longitude": -93.0377
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
+          ],
+          "opens": "07:00",
+          "closes": "19:00"
+        }
+      ],
+      "servesCuisine": ["American", "Indian", "Greek"],
+      "priceRange": "$$"
+    }
+    </script>
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://stockmensxdinner.com/">
+    <meta property="og:title" content="Stockmen's X Dinner - Neighborly Since 1969">
+    <meta property="og:description" content="Experience a South St. Paul legend at 501 Farwell Ave. Home-style cooking and neighborly service. Now serving Gyro Sandwiches!">
+    <meta property="og:image" content="https://stockmensxdinner.com/og-image.jpg">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://stockmensxdinner.com/">
+    <meta property="twitter:title" content="Stockmen's X Dinner - South St. Paul Legend">
+    <meta property="twitter:description" content="Fresh food and warm smiles at 501 Farwell Ave. Open 7 AM - 7 PM daily. Call us at 651-447-6985.">
+    <meta property="twitter:image" content="https://stockmensxdinner.com/og-image.jpg">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Bricolage+Grotesque:wght@200;400;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --diner-red: #d62828;
+            --diner-red-hover: #e63946;
+            --diner-gold: #fcbf49;
+            --diner-cream: #fdfaf5;
+            --diner-navy: #003049;
+            --diner-slate: #64748b;
+        }
+        * { -webkit-tap-highlight-color: transparent; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Fredoka', sans-serif;
+            background-color: var(--diner-cream);
+            color: var(--diner-navy);
+            line-height: 1.6;
+            overflow-x: hidden;
+            text-rendering: optimizeLegibility;
+            -webkit-font-smoothing: antialiased;
+        }
+        .font-display { font-family: 'Bricolage Grotesque', sans-serif; }
+        
+        /* GPU Accelerated Marquee for Ribbon */
+        @keyframes marquee {
+          0% { transform: translateX(0); }
+          100% { transform: translateX(-33.33%); }
+        }
+        .animate-marquee {
+          display: flex;
+          animation: marquee 40s linear infinite;
+          will-change: transform;
+        }
+
+        .btn-family {
+            background-color: var(--diner-red);
+            color: white;
+            padding: 0.75rem 2.5rem;
+            border-radius: 9999px;
+            font-weight: 700;
+            transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+            box-shadow: 0 10px 20px -5px rgba(214, 40, 40, 0.3);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+        .btn-family:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 15px 30px -5px rgba(214, 40, 40, 0.4);
+            background-color: var(--diner-red-hover);
+        }
+    </style>
+
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://esm.sh/react@^19.2.4",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+        "react/": "https://esm.sh/react@^19.2.4/",
+        "@google/genai": "https://esm.sh/@google/genai@^1.40.0",
+        "vite": "https://esm.sh/vite@^7.3.1",
+        "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.3"
+      }
+    }
+    </script>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" src="/src/index.tsx"></script>
+</body>
+</html>

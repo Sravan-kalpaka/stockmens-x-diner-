@@ -1,0 +1,7 @@
+{
+  "name": "Stockmen's X Dinner - Since 1969",
+  "description": "A high-end, neon-infused diner experience featuring an AI concierge powered by Gemini for personalized menu recommendations and dietary inquiries.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
